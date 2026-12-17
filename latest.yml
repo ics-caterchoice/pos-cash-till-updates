@@ -1,8 +1,8 @@
-version: 1.1.1
+version: 1.1.2
 files:
-  - url: POS Cash Till Setup 1.1.1.exe
-    sha512: 51rTMNW2Z8EBg/jUOVD4eckISJlixK3gKNwxx+Pn0PwBk24DhZfF9q8Vyx1Z8xUVuRC4jc2pzCHq/xubSWYULQ==
-    size: 100981403
-path: POS Cash Till Setup 1.1.1.exe
-sha512: 51rTMNW2Z8EBg/jUOVD4eckISJlixK3gKNwxx+Pn0PwBk24DhZfF9q8Vyx1Z8xUVuRC4jc2pzCHq/xubSWYULQ==
-releaseDate: '2026-12-17T21:35:35.162Z'
+  - url: POS Cash Till Setup 1.1.2.exe
+    sha512: vAe/aEN4yrUso4hSDbhLpu91dX3EzNatiRg+y8+Cz243vJn333caQiR7IFnmMZrtzRKmRX18NFrWEo8IOIKpKg==
+    size: 100981491
+path: POS Cash Till Setup 1.1.2.exe
+sha512: vAe/aEN4yrUso4hSDbhLpu91dX3EzNatiRg+y8+Cz243vJn333caQiR7IFnmMZrtzRKmRX18NFrWEo8IOIKpKg==
+releaseDate: '2026-12-17T21:56:45.056Z'
